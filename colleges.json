@@ -14,7 +14,7 @@
   "place": "Bacolod City, Oriental Mindoro",
   "short": "ABEIB",
   "initials": "ABEIB",
-  "logo": "logos/amaes.edu.ph.webp",
+  "logo": "logos/abe.edu.ph.webp",
   "logo_source": "website"
  },
  {
@@ -23,7 +23,7 @@
   "place": "Cainta, Rizal",
   "short": "ABEIB Cainta",
   "initials": "ABEIB",
-  "logo": "logos/amaes.edu.ph.webp",
+  "logo": "logos/abe.edu.ph.webp",
   "logo_source": "website"
  },
  {
@@ -41,7 +41,7 @@
   "place": "Iloilo City",
   "short": "ABEIB Iloilo",
   "initials": "ABEIB",
-  "logo": "logos/amaes.edu.ph.webp",
+  "logo": "logos/abe.edu.ph.webp",
   "logo_source": "website"
  },
  {
@@ -59,7 +59,7 @@
   "place": "Malolos City, Bulacan",
   "short": "ABEIC",
   "initials": "ABEIC",
-  "logo": "logos/amaes.edu.ph.webp",
+  "logo": "logos/abe.edu.ph.webp",
   "logo_source": "website"
  },
  {
@@ -86,7 +86,7 @@
   "place": "Cabanatuan City, Nueva Ecija",
   "short": "ABEIC Cabanatuan",
   "initials": "ABEIC",
-  "logo": "logos/amaes.edu.ph.webp",
+  "logo": "logos/abe.edu.ph.webp",
   "logo_source": "website"
  },
  {
@@ -95,7 +95,7 @@
   "place": "Las Piñas City, Metro Manila",
   "short": "ABEIC Las Piñas",
   "initials": "ABEIC",
-  "logo": "logos/amaes.edu.ph.webp",
+  "logo": "logos/abe.edu.ph.webp",
   "logo_source": "website"
  },
  {
@@ -104,7 +104,7 @@
   "place": "Manila, Metro Manila",
   "short": "ABEIC Manila",
   "initials": "ABEIC",
-  "logo": "logos/amaes.edu.ph.webp",
+  "logo": "logos/abe.edu.ph.webp",
   "logo_source": "website"
  },
  {
@@ -213,7 +213,7 @@
   "short": "Aces Tagum College",
   "initials": "ATC",
   "logo": "logos/fb-aces-tagum-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "ACLC College of Apalit",
@@ -230,8 +230,8 @@
   "place": "Balanga City, Bataan",
   "short": "ACLCC",
   "initials": "ACLCC",
-  "logo": "logos/img-aclc-college.webp",
-  "logo_source": "image-search"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "ACLC College of Bukidnon",
@@ -239,8 +239,8 @@
   "place": "Valencia City, Bukidnon",
   "short": "ACLCC",
   "initials": "ACLCC",
-  "logo": "logos/img-aclc-college.webp",
-  "logo_source": "image-search"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "ACLC College of Butuan City",
@@ -257,8 +257,8 @@
   "place": "Calapan City, Oriental Mindoro",
   "short": "ACLCC",
   "initials": "ACLCC",
-  "logo": "logos/img-aclc-college.webp",
-  "logo_source": "image-search"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "ACLC College of Commonwealth",
@@ -275,8 +275,8 @@
   "place": "Daet, Camarines Norte",
   "short": "ACLC College of Daet",
   "initials": "ACLCC",
-  "logo": "logos/img-aclc-college.webp",
-  "logo_source": "image-search"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "ACLC College of Iloilo",
@@ -311,8 +311,8 @@
   "place": "Mandaue City, Cebu",
   "short": "ACLCC",
   "initials": "ACLCC",
-  "logo": "logos/amaes.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "ACLC College of Manila",
@@ -329,8 +329,8 @@
   "place": "Koronadal City, South Cotabato",
   "short": "ACLC College of Marbel",
   "initials": "ACLCC",
-  "logo": "logos/img-aclc-college.webp",
-  "logo_source": "image-search"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "ACLC College of Meycauayan",
@@ -338,8 +338,8 @@
   "place": "Meycauayan City, Bulacan",
   "short": "ACLCC",
   "initials": "ACLCC",
-  "logo": "logos/img-aclc-college.webp",
-  "logo_source": "image-search"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "ACLC College of San Pablo",
@@ -420,7 +420,7 @@
   "short": "ACSI College Iloilo",
   "initials": "ACSIC",
   "logo": "logos/fb-acsi-college-iloilo.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "ACTS Computer College",
@@ -617,8 +617,8 @@
   "place": "Dasmariñas City, Cavite",
   "short": "AISAT College",
   "initials": "AISAT",
-  "logo": "logos/cvsu.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Aklan Catholic College",
@@ -699,7 +699,7 @@
   "short": "ASMC",
   "initials": "ASMC",
   "logo": "logos/fb-alfelor-sr-memorial-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Alhadeetha Mindanao College",
@@ -725,8 +725,8 @@
   "place": "Antipolo City, Rizal",
   "short": "All Nations College",
   "initials": "ANC",
-  "logo": "logos/amaes.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Alliance Graduate School",
@@ -753,7 +753,7 @@
   "short": "Altavas College",
   "initials": "AC",
   "logo": "logos/fb-altavas-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "AMA College",
@@ -1104,7 +1104,7 @@
   "short": "AMA School of Medicine",
   "initials": "AMASM",
   "logo": "logos/fb-ama-school-of-medicine.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Amando Cope College",
@@ -1113,7 +1113,7 @@
   "short": "Amando Cope College",
   "initials": "ACC",
   "logo": "logos/fb-amando-cope-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "AMYA Polytechnic College",
@@ -1184,8 +1184,8 @@
   "place": "Antipolo City, Rizal",
   "short": "AIT",
   "initials": "AIT",
-  "logo": "logos/aics.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Apayao State College",
@@ -1346,8 +1346,8 @@
   "place": "Balanga City, Bataan",
   "short": "APCAS",
   "initials": "APCAS",
-  "logo": "logos/apc.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Asia Pacific College of Business and Arts, Inc.",
@@ -1355,8 +1355,8 @@
   "place": "Rizal, Nueva Ecija",
   "short": "APCBA",
   "initials": "APCBA",
-  "logo": "logos/apc.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Asia Pacific International College",
@@ -1563,7 +1563,7 @@
   "short": "AITE Tiaong",
   "initials": "AITE",
   "logo": "logos/fb-asian-institute-of-technology-and-education.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Asian Institute of Technology, Sciences and Arts (AITSA)",
@@ -1571,8 +1571,8 @@
   "place": "Cabuyao City, Laguna",
   "short": "AITSA",
   "initials": "AITSA",
-  "logo": "logos/cvsu.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Asian International School of Aeronautics and Technology",
@@ -1634,8 +1634,8 @@
   "place": "Nabunturan, Davao de Oro",
   "short": "ACN",
   "initials": "ACN",
-  "logo": "logos/assumption.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Ateneo de Davao University",
@@ -1644,7 +1644,7 @@
   "short": "AdDU",
   "initials": "AdDU",
   "logo": "logos/fb-ateneo-de-davao-university.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Ateneo de Manila University Graduate School of Business",
@@ -1652,8 +1652,8 @@
   "place": "Makati City, Metro Manila",
   "short": "AMUGS",
   "initials": "AMUGS",
-  "logo": "logos/img-ateneo-de-manila-university.webp",
-  "logo_source": "image-search"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Ateneo de Manila University School of Medicine and Public Health",
@@ -1661,8 +1661,8 @@
   "place": "Pasig City, Metro Manila",
   "short": "AMUSM",
   "initials": "AMUSM",
-  "logo": "logos/img-ateneo-de-manila-university.webp",
-  "logo_source": "image-search"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Ateneo de Manila University",
@@ -1851,7 +1851,7 @@
   "short": "BMF",
   "initials": "BMF",
   "logo": "logos/fb-baliwag-maritime-foundation.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Baliwag Polytechnic College",
@@ -1895,8 +1895,8 @@
   "place": "Taytay, Rizal",
   "short": "BBSI",
   "initials": "BBSI",
-  "logo": "logos/ourladyofassumptioncollege.com.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Baptist Missionary Association Bible College",
@@ -1977,7 +1977,7 @@
   "short": "BHMC",
   "initials": "BHMC",
   "logo": "logos/fb-bataan-heroes-memorial-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Bataan Peninsula State University",
@@ -2175,7 +2175,7 @@
   "short": "BIST",
   "initials": "BIST",
   "logo": "logos/fb-bato-institute-of-science-and-technology.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Batuan Colleges",
@@ -2346,7 +2346,7 @@
   "short": "BTTC",
   "initials": "BTTC",
   "logo": "logos/fb-bicol-training-and-technological-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Bicol University Gubat Campus",
@@ -2616,7 +2616,7 @@
   "short": "Bohol Wisdom School",
   "initials": "BWS",
   "logo": "logos/fb-bohol-wisdom-school.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Bonaventure Colleges of Sorsogon",
@@ -2679,7 +2679,7 @@
   "short": "BST Grace College",
   "initials": "BSTGC",
   "logo": "logos/fb-bst-grace-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Bucas Grande Foundation College",
@@ -2706,13 +2706,13 @@
   "short": "BSJA",
   "initials": "BSJA",
   "logo": "logos/fb-buhi-st-joseph-academy.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Bukidnon State University",
   "campus": null,
   "place": "Malaybalay City, Bukidnon",
-  "short": "BSU",
+  "short": "Bukidnon State University",
   "initials": "BSU",
   "logo": "logos/buksu.edu.ph.webp",
   "logo_source": "website"
@@ -2748,7 +2748,7 @@
   "name": "Bukidnon State University",
   "campus": "Damulog Satellite ESC",
   "place": "Damulog, Bukidnon",
-  "short": "BSU",
+  "short": "Bukidnon State University",
   "initials": "BSU",
   "logo": "logos/buksu.edu.ph.webp",
   "logo_source": "website"
@@ -2784,7 +2784,7 @@
   "name": "Bukidnon State University",
   "campus": "Kitaotao Satellite ESC",
   "place": "Kitaotao, Bukidnon",
-  "short": "BSU",
+  "short": "Bukidnon State University",
   "initials": "BSU",
   "logo": "logos/buksu.edu.ph.webp",
   "logo_source": "website"
@@ -2829,7 +2829,7 @@
   "name": "Bukidnon State University",
   "campus": "Quezon Satellite ESC",
   "place": "Quezon, Bukidnon",
-  "short": "BSU",
+  "short": "Bukidnon State University",
   "initials": "BSU",
   "logo": "logos/buksu.edu.ph.webp",
   "logo_source": "website"
@@ -2838,7 +2838,7 @@
   "name": "Bukidnon State University",
   "campus": "San Fernando Satellite ESC",
   "place": "San Fernando, Bukidnon",
-  "short": "BSU",
+  "short": "Bukidnon State University",
   "initials": "BSU",
   "logo": "logos/buksu.edu.ph.webp",
   "logo_source": "website"
@@ -2949,7 +2949,7 @@
   "short": "BCC",
   "initials": "BCC",
   "logo": "logos/fb-burauen-community-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Butuan City Colleges",
@@ -3128,8 +3128,8 @@
   "place": "Calaca City, Batangas",
   "short": "CCGC",
   "initials": "CCGC",
-  "logo": "logos/pup.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Calamba Doctors' College",
@@ -3165,7 +3165,7 @@
   "short": "CWSC",
   "initials": "CWSC",
   "logo": "logos/fb-calbiga-western-samar-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Camarines Norte College",
@@ -3471,7 +3471,7 @@
   "short": "CCC",
   "initials": "CCC",
   "logo": "logos/fb-caramoan-community-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Carcar City College",
@@ -3552,7 +3552,7 @@
   "short": "CSEF",
   "initials": "CSEF",
   "logo": "logos/fb-carthel-science-educational-foundation.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Casiciaco Recoletos Seminary",
@@ -3597,7 +3597,7 @@
   "short": "Catanduanes Colleges",
   "initials": "CC",
   "logo": "logos/fb-catanduanes-colleges.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Catanduanes State University",
@@ -3750,7 +3750,7 @@
   "short": "CCC",
   "initials": "CCC",
   "logo": "logos/fb-cawayan-community-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "CBD College",
@@ -3759,7 +3759,7 @@
   "short": "CBD College",
   "initials": "CBDC",
   "logo": "logos/fb-cbd-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Cebu Doctor's University",
@@ -3776,8 +3776,8 @@
   "place": "Mandaue City, Cebu",
   "short": "CDUCM",
   "initials": "CDUCM",
-  "logo": "logos/cdu.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Cebu Eastern College",
@@ -3813,7 +3813,7 @@
   "short": "CMIC",
   "initials": "CMIC",
   "logo": "logos/fb-cebu-mary-immaculate-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Cebu Normal University",
@@ -4065,7 +4065,7 @@
   "short": "CLCST",
   "initials": "CLCST",
   "logo": "logos/fb-central-luzon-college-of-science-and-technology.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Central Luzon College of Science and Technology",
@@ -4074,7 +4074,7 @@
   "short": "CLCST",
   "initials": "CLCST",
   "logo": "logos/fb-central-luzon-college-of-science-and-technology.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Central Luzon Doctors' Hospital Educational Institution",
@@ -4325,8 +4325,8 @@
   "place": "Lala, Lanao del Norte",
   "short": "CKCM",
   "initials": "CKCM",
-  "logo": "logos/ckc.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Christ the King College of Science and Technology",
@@ -4334,8 +4334,8 @@
   "place": "Muntinlupa City, Metro Manila",
   "short": "CKCST",
   "initials": "CKCST",
-  "logo": "logos/ckc.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Christ the King College",
@@ -4497,7 +4497,7 @@
   "short": "City College of Naga",
   "initials": "CCN",
   "logo": "logos/fb-city-college-of-naga.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "City College of Ormoc",
@@ -4560,7 +4560,7 @@
   "short": "Clarendon College",
   "initials": "CC",
   "logo": "logos/fb-clarendon-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Claret College of Isabela",
@@ -4613,8 +4613,8 @@
   "place": "General Luna, Quezon",
   "short": "CGL",
   "initials": "CGL",
-  "logo": "logos/pup.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Colegio de Getafe",
@@ -4668,7 +4668,7 @@
   "short": "CCZ",
   "initials": "CCZ",
   "logo": "logos/fb-colegio-de-la-ciudad-de-zamboanga.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Colegio de la Purisima Concepcion",
@@ -4776,7 +4776,7 @@
   "short": "CPG",
   "initials": "CPG",
   "logo": "logos/fb-colegio-de-puerto-galera.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Colegio de San Antonio de Padua",
@@ -4866,7 +4866,7 @@
   "short": "CSJS",
   "initials": "CSJS",
   "logo": "logos/fb-colegio-de-san-juan-samar.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Colegio de San Leonardo",
@@ -4901,8 +4901,8 @@
   "place": "San Pedro City, Laguna",
   "short": "Colegio de San Pedro",
   "initials": "CSP",
-  "logo": "logos/amaes.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Colegio de San Rafael Arcangel",
@@ -4911,7 +4911,7 @@
   "short": "CSRA",
   "initials": "CSRA",
   "logo": "logos/fb-colegio-de-san-rafael-arcangel.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Colegio de San Sebastian-Sablayan",
@@ -4983,7 +4983,7 @@
   "short": "CSLLF",
   "initials": "CSLLF",
   "logo": "logos/fb-colegio-de-sta-lourdes-of-leyte-foundation.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Colegio de Sta. Monica of Polangui",
@@ -5001,7 +5001,7 @@
   "short": "CSTAF",
   "initials": "CSTAF",
   "logo": "logos/fb-colegio-de-sta-teresa-de-avila-foundation.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Colegio de Sto. Domingo de Silos",
@@ -5028,7 +5028,7 @@
   "short": "CSCJ",
   "initials": "CSCJ",
   "logo": "logos/fb-colegio-del-sagrado-corazon-de-jesus.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Colegio ng Lungsod ng Batangas",
@@ -5154,7 +5154,7 @@
   "short": "CSL",
   "initials": "CSL",
   "logo": "logos/fb-college-of-st-lawrence.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "College of St. Catherine",
@@ -5172,7 +5172,7 @@
   "short": "College of St. John",
   "initials": "CSJ",
   "logo": "logos/fb-college-of-st-john.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "College of Subic Montesorri",
@@ -5181,7 +5181,7 @@
   "short": "CSM Dinalupihan",
   "initials": "CSM",
   "logo": "logos/fb-college-of-subic-montesorri.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "College of Subic Montessori",
@@ -5190,7 +5190,7 @@
   "short": "CSM Subic Bay",
   "initials": "CSM",
   "logo": "logos/fb-college-of-subic-montessori.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "College of Technological Sciences",
@@ -5271,7 +5271,7 @@
   "short": "CCM",
   "initials": "CCM",
   "logo": "logos/fb-community-college-of-manito.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Computer Arts and Technological College",
@@ -5307,7 +5307,7 @@
   "short": "CCDI",
   "initials": "CCDI",
   "logo": "logos/fb-computer-communication-development-institute.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Computer Communication Development Institute",
@@ -5316,7 +5316,7 @@
   "short": "CCDI Naga",
   "initials": "CCDI",
   "logo": "logos/fb-computer-communication-development-institute.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Computer Communication Development Institute",
@@ -5325,7 +5325,7 @@
   "short": "CCDI Sorsogon",
   "initials": "CCDI",
   "logo": "logos/fb-computer-communication-development-institute.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Computer Systems Institute",
@@ -5397,7 +5397,7 @@
   "short": "CBBC",
   "initials": "CBBC",
   "logo": "logos/fb-convention-baptist-bible-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Cor Jesu College",
@@ -5559,7 +5559,7 @@
   "short": "CVE Colleges",
   "initials": "CVEC",
   "logo": "logos/fb-cve-colleges.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Daehan College of Business and Technology",
@@ -5585,8 +5585,8 @@
   "place": "Lucena City, Quezon",
   "short": "DLL",
   "initials": "DLL",
-  "logo": "logos/lu.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Dalubhasaan ng Lungsod ng San Pablo",
@@ -5613,7 +5613,7 @@
   "short": "DBPMC",
   "initials": "DBPMC",
   "logo": "logos/fb-daniel-b-pena-memorial-college-foundation.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Daraga Community College",
@@ -5820,7 +5820,7 @@
   "short": "DWC",
   "initials": "DWC",
   "logo": "logos/fb-davao-winchester-colleges.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "De la Salle Andres Soriano Memorial College",
@@ -5862,8 +5862,8 @@
   "name": "De la Salle University",
   "campus": "Dasmariñas",
   "place": "Dasmariñas City, Cavite",
-  "short": "De la Salle University",
-  "initials": "SU",
+  "short": "DLSU Dasmariñas",
+  "initials": "DLSU",
   "logo": "logos/img-de-la-salle-university.webp",
   "logo_source": "image-search"
  },
@@ -5871,8 +5871,8 @@
   "name": "De la Salle University",
   "campus": "Manila",
   "place": "Manila, Metro Manila",
-  "short": "De la Salle University",
-  "initials": "SU",
+  "short": "DLSU Manila",
+  "initials": "DLSU",
   "logo": "logos/img-de-la-salle-university.webp",
   "logo_source": "image-search"
  },
@@ -5900,8 +5900,8 @@
   "place": "Antipolo City, Rizal",
   "short": "SCSB Antipolo",
   "initials": "SCSB",
-  "logo": "logos/pup.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "De Ocampo Memorial College",
@@ -5919,7 +5919,7 @@
   "short": "VIT",
   "initials": "VIT",
   "logo": "logos/fb-de-vera-institute-of-technology.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Deaf Evangelistic Alliance Foundation",
@@ -5955,7 +5955,7 @@
   "short": "Diliman College",
   "initials": "DC",
   "logo": "logos/fb-diliman-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Dingalan Community College",
@@ -5973,7 +5973,7 @@
   "short": "DCIT",
   "initials": "DCIT",
   "logo": "logos/fb-dipolog-city-institute-of-technology.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Divina Pastora College",
@@ -6063,7 +6063,7 @@
   "short": "DWCV",
   "initials": "DWCV",
   "logo": "logos/fb-divine-word-college-of-vigan.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Divine Word Mission Seminary",
@@ -6081,7 +6081,7 @@
   "short": "Divine Word Seminary",
   "initials": "DWS",
   "logo": "logos/fb-divine-word-seminary.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "DMC College Foundation",
@@ -6648,7 +6648,7 @@
   "short": "EMC",
   "initials": "EMC",
   "logo": "logos/fb-edenton-mission-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Eduardo L. Joson Memorial College",
@@ -6756,7 +6756,7 @@
   "short": "Erhard Science College",
   "initials": "ESC",
   "logo": "logos/fb-erhard-science-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Erhard Systems Technological Institute",
@@ -6791,8 +6791,8 @@
   "place": "Gen. Mariano Alvarez, Cavite",
   "short": "ERIST Cavite",
   "initials": "ERIST",
-  "logo": "logos/urs.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Evangelical Mission College",
@@ -6837,7 +6837,7 @@
   "short": "EEFC",
   "initials": "EEFC",
   "logo": "logos/fb-evelyn-e-fabie-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Exact Colleges of Asia",
@@ -6846,7 +6846,7 @@
   "short": "Exact Colleges of Asia",
   "initials": "ECA",
   "logo": "logos/fb-exact-colleges-of-asia.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "F.L. Vargas College",
@@ -6927,7 +6927,7 @@
   "short": "FSST",
   "initials": "FSST",
   "logo": "logos/fb-fatima-school-of-science-and-technology.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "FDSA Aviation College of Science and Technology",
@@ -7044,7 +7044,7 @@
   "short": "FEU Roosevelt",
   "initials": "FEUR",
   "logo": "logos/fb-feu-roosevelt.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "FEU-Dr. Nicanor Reyes Medical Foundation",
@@ -7089,7 +7089,7 @@
   "short": "FAITH",
   "initials": "FAITH",
   "logo": "logos/fb-first-asia-institute-of-technology-and-humanities.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "First City Providential College",
@@ -7197,7 +7197,7 @@
   "short": "Gapan City College",
   "initials": "GCC",
   "logo": "logos/fb-gapan-city-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Garcia College of Technology",
@@ -7224,7 +7224,7 @@
   "short": "GCD",
   "initials": "GCD",
   "logo": "logos/fb-gardner-college-diliman.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "General Baptist Bible College",
@@ -7314,7 +7314,7 @@
   "short": "Gingoog City College",
   "initials": "GCC",
   "logo": "logos/fb-gingoog-city-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "GK College of Business Arts and Technology",
@@ -7341,7 +7341,7 @@
   "short": "GATE",
   "initials": "GATE",
   "logo": "logos/fb-global-academy-of-technology-and-entrepreneurship.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Global City Innovative College",
@@ -7359,7 +7359,7 @@
   "short": "GRC",
   "initials": "GRC",
   "logo": "logos/fb-global-reciprocal-colleges.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Global School for Technological Studies",
@@ -7404,7 +7404,7 @@
   "short": "GHPC",
   "initials": "GHPC",
   "logo": "logos/fb-golden-heritage-polytechnic-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Golden Link College Foundation",
@@ -7440,7 +7440,7 @@
   "short": "Golden West Colleges",
   "initials": "GWC",
   "logo": "logos/fb-golden-west-colleges.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Goldenstate College",
@@ -7449,7 +7449,7 @@
   "short": "Goldenstate College",
   "initials": "GC",
   "logo": "logos/fb-goldenstate-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Goldenstate College of Kiamba",
@@ -7457,8 +7457,8 @@
   "place": "Kiamba, Sarangani",
   "short": "GCK",
   "initials": "GCK",
-  "logo": "logos/fb-goldenstate-college.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Goldenstate College of Koronadal City",
@@ -7475,8 +7475,8 @@
   "place": "Maasim, Sarangani",
   "short": "GCM",
   "initials": "GCM",
-  "logo": "logos/fb-goldenstate-college.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Goldenstate College of Malungon",
@@ -7484,8 +7484,8 @@
   "place": "Malungon, Sarangani",
   "short": "GCM",
   "initials": "GCM",
-  "logo": "logos/fb-goldenstate-college.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Goodwill Colleges of North Eastern Philippines",
@@ -7575,7 +7575,7 @@
   "short": "Grabsum School",
   "initials": "GS",
   "logo": "logos/fb-grabsum-school.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Grace Bible Integrated Academy, Inc.",
@@ -7620,7 +7620,7 @@
   "short": "GCST",
   "initials": "GCST",
   "logo": "logos/fb-granby-colleges-of-science-technology.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Green International Technological College",
@@ -7835,8 +7835,8 @@
   "place": "Davao City, Davao del Sur",
   "short": "HCCC",
   "initials": "HCCC",
-  "logo": "logos/holycrosscollegepampanga.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Holy Cross College of Carigara",
@@ -7853,8 +7853,8 @@
   "place": "Davao City, Davao del Sur",
   "short": "HCCS",
   "initials": "HCCS",
-  "logo": "logos/holycrosscollegepampanga.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Holy Cross College",
@@ -7908,7 +7908,7 @@
   "short": "HRCF",
   "initials": "HRCF",
   "logo": "logos/fb-holy-rosary-college-foundation.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Holy Rosary Colleges Foundation",
@@ -7926,7 +7926,7 @@
   "short": "HRMS",
   "initials": "HRMS",
   "logo": "logos/fb-holy-rosary-major-seminary.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Holy Spirit College Foundation of Leyte",
@@ -7979,8 +7979,8 @@
   "place": "Labo, Camarines Norte",
   "short": "HTCS",
   "initials": "HTCS",
-  "logo": "logos/img-holy-trinity-college.webp",
-  "logo_source": "image-search"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Holy Trinity University",
@@ -8321,8 +8321,8 @@
   "place": "Iloilo City",
   "short": "IDCM",
   "initials": "IDCM",
-  "logo": "logos/idc.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Iloilo Merchant Marine School",
@@ -8384,8 +8384,8 @@
   "place": "Barotac Nuevo, Iloilo",
   "short": "ISCF",
   "initials": "ISCF",
-  "logo": "logos/isufst.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Iloilo State College of Fisheries",
@@ -8393,8 +8393,8 @@
   "place": "Dingle, Iloilo",
   "short": "ISCF Dingle",
   "initials": "ISCF",
-  "logo": "logos/isufst.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Iloilo State college of Fisheries",
@@ -8402,8 +8402,8 @@
   "place": "Dumangas, Iloilo",
   "short": "ISCF Dumangas",
   "initials": "ISCF",
-  "logo": "logos/isufst.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Iloilo State College of Fisheries",
@@ -8411,8 +8411,8 @@
   "place": "Barotac Nuevo, Iloilo",
   "short": "ISCF",
   "initials": "ISCF",
-  "logo": "logos/isufst.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Iloilo State College of Fisheries",
@@ -8420,8 +8420,8 @@
   "place": "San Enrique, Iloilo",
   "short": "ISCF San Enrique",
   "initials": "ISCF",
-  "logo": "logos/isufst.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Immaculada Concepcion College",
@@ -8430,7 +8430,7 @@
   "short": "ICC",
   "initials": "ICC",
   "logo": "logos/fb-immaculada-concepcion-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Immaculate Conception Archdiocesan School",
@@ -8573,8 +8573,8 @@
   "place": "Consolacion, Cebu",
   "short": "ICC",
   "initials": "ICC",
-  "logo": "logos/fb-informatics-college.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Informatics College",
@@ -8583,7 +8583,7 @@
   "short": "Informatics College",
   "initials": "IC",
   "logo": "logos/fb-informatics-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Informatics College",
@@ -8592,7 +8592,7 @@
   "short": "Informatics College",
   "initials": "IC",
   "logo": "logos/fb-informatics-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Information and Communications Technology Academy",
@@ -8628,7 +8628,7 @@
   "short": "Initao College",
   "initials": "IC",
   "logo": "logos/fb-initao-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Innovative College of Science and Technology",
@@ -8655,7 +8655,7 @@
   "short": "ICFH",
   "initials": "ICFH",
   "logo": "logos/fb-institute-of-community-and-family-health.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Institute of Formation and Religious Studies",
@@ -8934,7 +8934,7 @@
   "short": "JEMCC",
   "initials": "JEMCC",
   "logo": "logos/fb-je-mondejar-computer-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Jesus Is Lord Colleges Foundation",
@@ -8979,7 +8979,7 @@
   "short": "JBLCF Bacolod",
   "initials": "JBLCF",
   "logo": "logos/fb-john-b-lacson-colleges-foundation.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "John B. Lacson Foundation Maritime University",
@@ -9006,7 +9006,7 @@
   "short": "John Paul College",
   "initials": "JPC",
   "logo": "logos/fb-john-paul-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "John Wesley College",
@@ -9276,7 +9276,7 @@
   "short": "KCI",
   "initials": "KCI",
   "logo": "logos/fb-king-s-college-of-isulan.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "King's College of Marbel",
@@ -9338,8 +9338,8 @@
   "place": "Dasmariñas City, Cavite",
   "short": "KLD",
   "initials": "KLD",
-  "logo": "logos/upou.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Kolehiyo ng Lungsod ng Lipa",
@@ -9384,7 +9384,7 @@
   "short": "Kulaman Academy",
   "initials": "KA",
   "logo": "logos/fb-kulaman-academy.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Kurios Christian Colleges Foundation",
@@ -9402,7 +9402,7 @@
   "short": "CCC",
   "initials": "CCC",
   "logo": "logos/fb-la-carlota-city-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "La Concepcion College",
@@ -9573,7 +9573,7 @@
   "short": "UCST",
   "initials": "UCST",
   "logo": "logos/fb-la-union-college-of-science-and-technology.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "La Verdad Christian College",
@@ -9735,7 +9735,7 @@
   "short": "Lapu-lapu City College",
   "initials": "LLCC",
   "logo": "logos/fb-lapu-lapu-city-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Leading Edge International Aviation Academy",
@@ -9770,8 +9770,8 @@
   "place": "Lemery, Batangas",
   "short": "Lemery Colleges",
   "initials": "LC",
-  "logo": "logos/amaes.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Leon Guinto Memorial College",
@@ -9780,7 +9780,7 @@
   "short": "LGMC",
   "initials": "LGMC",
   "logo": "logos/fb-leon-guinto-memorial-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Leyte Colleges",
@@ -9834,7 +9834,7 @@
   "short": "Liceo de Davao",
   "initials": "LD",
   "logo": "logos/fb-liceo-de-davao.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Liceo de Masbate",
@@ -9915,7 +9915,7 @@
   "short": "LDWBC",
   "initials": "LDWBC",
   "logo": "logos/fb-loral-douglas-woosley-bethany-colleges.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Lorma Colleges",
@@ -9996,7 +9996,7 @@
   "short": "Luna Goco Colleges",
   "initials": "LGC",
   "logo": "logos/fb-luna-goco-colleges.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Lyceum de San Pablo",
@@ -10076,8 +10076,8 @@
   "place": "Balayan, Batangas",
   "short": "LSL",
   "initials": "LSL",
-  "logo": "logos/pup.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Lyceum of St. Dominic",
@@ -10158,7 +10158,7 @@
   "short": "Lyceum of Tuao",
   "initials": "LT",
   "logo": "logos/fb-lyceum-of-tuao.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Lyceum of Western Luzon – Zambales",
@@ -10175,8 +10175,8 @@
   "place": "Tiaong, Quezon",
   "short": "LTC",
   "initials": "LTC",
-  "logo": "logos/cvsu.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Mabalacat City College",
@@ -10212,7 +10212,7 @@
   "short": "Maco de Oro College",
   "initials": "MOC",
   "logo": "logos/fb-maco-de-oro-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Madridejos Community College",
@@ -10509,7 +10509,7 @@
   "short": "MITC",
   "initials": "MITC",
   "logo": "logos/fb-marbel-institute-of-technical-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Marbel School of Science and Technology",
@@ -10553,8 +10553,8 @@
   "place": "Baliwag City, Bulacan",
   "short": "MCB",
   "initials": "MCB",
-  "logo": "logos/mariancollege.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Mariano Marcos State University-College of Agriculture and Forestry",
@@ -10635,7 +10635,7 @@
   "short": "MMC",
   "initials": "MMC",
   "logo": "logos/fb-marinduque-midwest-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Marinduque State University",
@@ -10644,16 +10644,16 @@
   "short": "MSU Gasan",
   "initials": "MSU",
   "logo": "logos/fb-marinduque-state-university.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Marinduque State University",
   "campus": "Main campus",
   "place": "Boac, Marinduque",
-  "short": "MSU",
+  "short": "MSU Boac",
   "initials": "MSU",
   "logo": "logos/fb-marinduque-state-university.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Marinduque State University",
@@ -10662,7 +10662,7 @@
   "short": "MSU Sta. Cruz",
   "initials": "MSU",
   "logo": "logos/fb-marinduque-state-university.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Marinduque State University",
@@ -10671,7 +10671,7 @@
   "short": "MSU Torrijos",
   "initials": "MSU",
   "logo": "logos/fb-marinduque-state-university.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Mariners' Polytechnic Colleges Foundation of Canaman",
@@ -10725,7 +10725,7 @@
   "short": "MMC",
   "initials": "MMC",
   "logo": "logos/fb-martinez-memorial-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Marvelous College of Technology",
@@ -10752,7 +10752,7 @@
   "short": "Mary Chiles College",
   "initials": "MCC",
   "logo": "logos/fb-mary-chiles-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Mary Help of Christian College, Salesian Sisters",
@@ -10796,8 +10796,8 @@
   "place": "Quezon City, Metro Manila",
   "short": "MQCQC",
   "initials": "MQCQC",
-  "logo": "logos/fb-mary-the-queen-college.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Mary the Queen College",
@@ -10806,7 +10806,7 @@
   "short": "Mary the Queen College",
   "initials": "MQC",
   "logo": "logos/fb-mary-the-queen-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Mary's Children Formation College",
@@ -10842,7 +10842,7 @@
   "short": "MPC",
   "initials": "MPC",
   "logo": "logos/fb-marymount-professional-colleges.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Masbate Central Technical Institute",
@@ -10869,7 +10869,7 @@
   "short": "MPDC",
   "initials": "MPDC",
   "logo": "logos/fb-masbate-polytechnic-and-development-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Masters Technological Institute of Mindanao",
@@ -11022,7 +11022,7 @@
   "short": "MMAC",
   "initials": "MMAC",
   "logo": "logos/fb-merchant-marine-academy-of-caraga.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Meridian International College of Business and Arts",
@@ -11343,7 +11343,7 @@
   "name": "Mindoro State University",
   "campus": "Calapan City Campus",
   "place": "Calapan City, Oriental Mindoro",
-  "short": "MSU",
+  "short": "Mindoro State University",
   "initials": "MSU",
   "logo": "logos/minsu.edu.ph.webp",
   "logo_source": "website"
@@ -11352,7 +11352,7 @@
   "name": "Mindoro State University",
   "campus": "Main campus",
   "place": "Victoria, Oriental Mindoro",
-  "short": "MSU",
+  "short": "Mindoro State University",
   "initials": "MSU",
   "logo": "logos/minsu.edu.ph.webp",
   "logo_source": "website"
@@ -11535,7 +11535,7 @@
   "short": "Mountview College",
   "initials": "MC",
   "logo": "logos/fb-mountview-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "MRDA Academic Center",
@@ -11679,7 +11679,7 @@
   "short": "NPCST",
   "initials": "NPCST",
   "logo": "logos/fb-national-polytechnic-college-of-science-and-technology.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "National University",
@@ -11697,7 +11697,7 @@
   "short": "NPC",
   "initials": "NPC",
   "logo": "logos/fb-navotas-polytechnic-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Nazarenus College and Hospital Foundation",
@@ -11724,7 +11724,7 @@
   "short": "NBS College",
   "initials": "NBSC",
   "logo": "logos/fb-nbs-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Negros College",
@@ -11733,7 +11733,7 @@
   "short": "Negros College",
   "initials": "NC",
   "logo": "logos/fb-negros-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Negros Maritime College Foundation",
@@ -11895,7 +11895,7 @@
   "short": "NICOSAT Colleges",
   "initials": "NC",
   "logo": "logos/fb-nicosat-colleges.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "NJ Valdez Colleges Foundation",
@@ -12048,7 +12048,7 @@
   "short": "Northeastern College",
   "initials": "NC",
   "logo": "logos/fb-northeastern-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Northeastern Mindanao Colleges",
@@ -12165,7 +12165,7 @@
   "short": "NLAC",
   "initials": "NLAC",
   "logo": "logos/fb-northern-luzon-adventist-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Northern Mindanao Colleges",
@@ -12237,7 +12237,7 @@
   "short": "NZC",
   "initials": "NZC",
   "logo": "logos/fb-northern-zambales-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Northills College of Asia (NCA)",
@@ -12255,7 +12255,7 @@
   "short": "NTC",
   "initials": "NTC",
   "logo": "logos/fb-northlink-technological-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Northwest Samar State University",
@@ -12290,8 +12290,8 @@
   "place": "Tudela, Misamis Occidental",
   "short": "NMCC",
   "initials": "NMCC",
-  "logo": "logos/ncmc.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Northwestern Mindanao State College of Science and Technology",
@@ -12306,7 +12306,7 @@
   "name": "Northwestern University",
   "campus": null,
   "place": "Laoag City, Ilocos Norte",
-  "short": "NU",
+  "short": "Northwestern University",
   "initials": "NU",
   "logo": null,
   "logo_source": null
@@ -12372,7 +12372,7 @@
   "short": "NDSC",
   "initials": "NDSC",
   "logo": "logos/fb-notre-dame-of-salaman-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Notre Dame of Tacurong College",
@@ -12408,7 +12408,7 @@
   "short": "NU Bacolod",
   "initials": "NUB",
   "logo": "logos/fb-nu-bacolod.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "NU Bulacan",
@@ -12615,7 +12615,7 @@
   "short": "NZC",
   "initials": "NZC",
   "logo": "logos/fb-nuevo-zamboanga-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "NYK-TDG Maritime Academy",
@@ -12785,8 +12785,8 @@
   "place": "San Pedro City, Laguna",
   "short": "OLACL",
   "initials": "OLACL",
-  "logo": "logos/ourladyofassumptioncollege.com.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Our Lady of Assumption College",
@@ -12857,8 +12857,8 @@
   "place": "Silang, Cavite",
   "short": "OLSCS",
   "initials": "OLSCS",
-  "logo": "logos/aics.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Our Lady of Lourdes College",
@@ -12875,8 +12875,8 @@
   "place": "Daet, Camarines Norte",
   "short": "OLLCF",
   "initials": "OLLCF",
-  "logo": "logos/ollc.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Our Lady of Lourdes Seminary",
@@ -12912,7 +12912,7 @@
   "short": "OLMC",
   "initials": "OLMC",
   "logo": "logos/fb-our-lady-of-mercy-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Our Lady of Peace College Seminary",
@@ -13020,7 +13020,7 @@
   "short": "Oxfordian Colleges",
   "initials": "OC",
   "logo": "logos/fb-oxfordian-colleges.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "PACE Graduate School of Christian Education",
@@ -13038,7 +13038,7 @@
   "short": "PIC",
   "initials": "PIC",
   "logo": "logos/fb-pacific-intercontinental-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Pacific Southbay College",
@@ -13055,8 +13055,8 @@
   "place": "Paete, Laguna",
   "short": "PSBC",
   "initials": "PSBC",
-  "logo": "logos/iccbalayan.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Pagadian Capitol College",
@@ -13074,7 +13074,7 @@
   "short": "PCIC",
   "initials": "PCIC",
   "logo": "logos/fb-pagadian-city-international-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Palaris College",
@@ -13296,7 +13296,7 @@
   "name": "Pamantasan ng Lungsod ng Marikina",
   "campus": null,
   "place": "Marikina City, Metro Manila",
-  "short": "PLM",
+  "short": "PLM Marikina",
   "initials": "PLM",
   "logo": "logos/plmar.edu.ph.webp",
   "logo_source": "website"
@@ -13314,7 +13314,7 @@
   "name": "Pamantasan ng Lungsod ng Muntinlupa",
   "campus": null,
   "place": "Muntinlupa City, Metro Manila",
-  "short": "PLM",
+  "short": "PLM Muntinlupa",
   "initials": "PLM",
   "logo": "logos/wiki-pamantasan-ng-lungsod-ng-muntinlupa.webp",
   "logo_source": "wikipedia"
@@ -13407,7 +13407,7 @@
   "short": "PPC",
   "initials": "PPC",
   "logo": "logos/fb-pangasinan-polytechnic-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Pangasinan State University",
@@ -13533,7 +13533,7 @@
   "short": "Parañaque City College",
   "initials": "PCC",
   "logo": "logos/fb-paranaque-city-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Partido College",
@@ -13632,7 +13632,7 @@
   "short": "Passi City College",
   "initials": "PCC",
   "logo": "logos/fb-passi-city-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Pateros Technological College",
@@ -13659,7 +13659,7 @@
   "short": "PATTS",
   "initials": "PATTS",
   "logo": "logos/fb-patts-college-of-aeronautics.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Paul College of Leadership",
@@ -13685,8 +13685,8 @@
   "place": "Malasiqui, Pangasinan",
   "short": "PHCP",
   "initials": "PHCP",
-  "logo": "logos/uphsl.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Perpetual Help Paramedical School",
@@ -13740,7 +13740,7 @@
   "short": "PBTSC",
   "initials": "PBTSC",
   "logo": "logos/fb-philippine-best-training-systems-colleges.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Philippine Central Islands College Foundation",
@@ -13821,7 +13821,7 @@
   "short": "PCNL",
   "initials": "PCNL",
   "logo": "logos/fb-philippine-college-of-northwestern-luzon.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Philippine College of Science and Technology",
@@ -14135,8 +14135,8 @@
   "place": "Gen. Mariano Alvarez, Cavite",
   "short": "PTISA Central",
   "initials": "PTISA",
-  "logo": "logos/urs.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Philippine Women's College of Davao",
@@ -14181,7 +14181,7 @@
   "short": "PCF",
   "initials": "PCF",
   "logo": "logos/fb-philsin-college-foundation.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "PHINMA-Upang College Urdaneta",
@@ -14189,8 +14189,8 @@
   "place": "Urdaneta City, Pangasinan",
   "short": "PHINM",
   "initials": "PHINM",
-  "logo": "logos/up.phinma.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Pilar Colege of Zamboanga City",
@@ -14271,7 +14271,7 @@
   "short": "PXIIC",
   "initials": "PXIIC",
   "logo": "logos/fb-pius-xii-college-iloilo.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "PLT College",
@@ -14280,7 +14280,7 @@
   "short": "PLT College",
   "initials": "PLTC",
   "logo": "logos/fb-plt-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "PLT College of Guinobatan",
@@ -14289,7 +14289,7 @@
   "short": "PLTCG",
   "initials": "PLTCG",
   "logo": "logos/fb-plt-college-of-guinobatan.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "PMI Colleges",
@@ -14685,7 +14685,7 @@
   "short": "PFC",
   "initials": "PFC",
   "logo": "logos/fb-primasia-foundation-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Prince of Peace College",
@@ -14766,7 +14766,7 @@
   "short": "QIT",
   "initials": "QIT",
   "logo": "logos/fb-quezon-institute-of-technology.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Quezon Memorial Institute of Siquijor",
@@ -14775,7 +14775,7 @@
   "short": "QMIS",
   "initials": "QMIS",
   "logo": "logos/fb-quezon-memorial-institute-of-siquijor.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Quezonian Educational College",
@@ -14783,8 +14783,8 @@
   "place": "Atimonan, Quezon",
   "short": "QEC",
   "initials": "QEC",
-  "logo": "logos/sct.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Quirino State University",
@@ -14883,7 +14883,7 @@
   "short": "Regina Mondi College",
   "initials": "RMC",
   "logo": "logos/fb-regina-mondi-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Regis Marie College",
@@ -14928,7 +14928,7 @@
   "short": "RCG",
   "initials": "RCG",
   "logo": "logos/fb-republic-colleges-of-guinobatan.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Republican College",
@@ -14936,8 +14936,8 @@
   "place": "Quezon City, Metro Manila",
   "short": "Republican College",
   "initials": "RC",
-  "logo": "logos/sjc.phinma.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Richwell Colleges",
@@ -15053,8 +15053,8 @@
   "place": "Parañaque City, Metro Manila",
   "short": "RSCP",
   "initials": "RSCP",
-  "logo": "logos/img-rogationist-seminary-college.webp",
-  "logo_source": "image-search"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Rogationist Seminary College",
@@ -15216,7 +15216,7 @@
   "short": "RCC",
   "initials": "RCC",
   "logo": "logos/fb-royal-christian-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Sacred Heart Academy of Sta. Maria Bulacan",
@@ -15242,8 +15242,8 @@
   "place": "Calamba, Misamis Occidental",
   "short": "SHCC",
   "initials": "SHCC",
-  "logo": "logos/shc.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Sacred Heart Seminary",
@@ -15252,7 +15252,7 @@
   "short": "Sacred Heart Seminary",
   "initials": "SHS",
   "logo": "logos/fb-sacred-heart-seminary.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Sacred Heart Seminary (Bacolod) School",
@@ -15260,8 +15260,8 @@
   "place": "Bacolod City, Negros Occidental",
   "short": "SHSS",
   "initials": "SHSS",
-  "logo": "logos/fb-sacred-heart-seminary.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Sact Mutien College",
@@ -15287,8 +15287,8 @@
   "place": "San Jose del Monte City, Bulacan",
   "short": "SACT",
   "initials": "SACT",
-  "logo": "logos/collegeofsaintanthony.com.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Saint Anthony Mary Claret College",
@@ -15333,7 +15333,7 @@
   "short": "SAS",
   "initials": "SAS",
   "logo": "logos/fb-st-augustine-seminary.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Saint Benilde International School",
@@ -15360,7 +15360,7 @@
   "short": "Saint Columban College",
   "initials": "SCC",
   "logo": "logos/fb-st-columban-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Saint Columban's College",
@@ -15405,7 +15405,7 @@
   "short": "Saint Francis College",
   "initials": "SFC",
   "logo": "logos/fb-st-francis-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Saint Francis Institute of Computer Studies",
@@ -15441,7 +15441,7 @@
   "short": "SFXC",
   "initials": "SFXC",
   "logo": "logos/fb-st-francis-xavier-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Saint Francis Xavier College Seminary",
@@ -15477,7 +15477,7 @@
   "short": "SJMVS",
   "initials": "SJMVS",
   "logo": "logos/fb-st-john-mary-vianney-seminary-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Saint Joseph College",
@@ -15495,7 +15495,7 @@
   "short": "SJCC",
   "initials": "SJCC",
   "logo": "logos/fb-st-joseph-college-of-canlaon.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Saint Joseph College of Rosario Batangas",
@@ -15531,7 +15531,7 @@
   "short": "SJSC",
   "initials": "SJSC",
   "logo": "logos/fb-st-joseph-seminary-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Saint Joseph's College of Baggao",
@@ -15576,7 +15576,7 @@
   "short": "SLMC Bogo",
   "initials": "SLMC",
   "logo": "logos/fb-st-louise-de-marillac-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Saint Mary's Angels College of Pampanga",
@@ -15648,7 +15648,7 @@
   "short": "Saint Michael College",
   "initials": "SMC",
   "logo": "logos/fb-st-michael-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Saint Michael's College of Laguna",
@@ -15665,8 +15665,8 @@
   "place": "Cebu City",
   "short": "SPCF",
   "initials": "SPCF",
-  "logo": "logos/uc.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Saint Paul College of Ilocos Sur",
@@ -15711,7 +15711,7 @@
   "short": "SPCS",
   "initials": "SPCS",
   "logo": "logos/fb-st-peter-college-seminary.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Saint Peter's College of Toril",
@@ -15774,7 +15774,7 @@
   "short": "STAC",
   "initials": "STAC",
   "logo": "logos/fb-st-thomas-aquinas-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Saint Tonis College",
@@ -15792,7 +15792,7 @@
   "short": "SVPCS",
   "initials": "SVPCS",
   "logo": "logos/fb-st-vincent-de-paul-college-seminary.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Saint Vincent de Paul Diocesan College",
@@ -15926,8 +15926,8 @@
   "place": "General Trias City, Cavite",
   "short": "SCCGT",
   "initials": "SCCGT",
-  "logo": "logos/urs.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "San Agustin Institute of Technology",
@@ -16025,8 +16025,8 @@
   "place": "San Francisco, Quezon",
   "short": "SFMC",
   "initials": "SFMC",
-  "logo": "logos/pup.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "San Ildefonso College",
@@ -16053,7 +16053,7 @@
   "short": "SJCC",
   "initials": "SJCC",
   "logo": "logos/fb-san-jose-christian-colleges.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "San Jose Community College",
@@ -16089,7 +16089,7 @@
   "short": "SLRS",
   "initials": "SLRS",
   "logo": "logos/fb-san-lorenzo-ruiz-seminary.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "San Mateo Municipal College",
@@ -16151,8 +16151,8 @@
   "place": "Calamba City, Laguna",
   "short": "SSCR Canlubang",
   "initials": "SSCR",
-  "logo": "logos/sscr.edu.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "San Sebastian College",
@@ -16242,7 +16242,7 @@
   "short": "Santiago City Colleges",
   "initials": "SCC",
   "logo": "logos/fb-santiago-city-colleges.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Santiago\"Santy\" R. Austria College",
@@ -16269,7 +16269,7 @@
   "short": "Santo Niño Seminary",
   "initials": "SNS",
   "logo": "logos/fb-santo-nino-seminary.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Sapphire International Aviation Academy",
@@ -16296,7 +16296,7 @@
   "short": "SFA",
   "initials": "SFA",
   "logo": "logos/fb-school-of-fashion-and-the-arts.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Sea and Sky College",
@@ -16323,7 +16323,7 @@
   "short": "SMSC",
   "initials": "SMSC",
   "logo": "logos/fb-seminaryo-mayor-de-san-carlos.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Senator Ninoy Aquino College Foundation",
@@ -16359,7 +16359,7 @@
   "short": "Shepherdville College",
   "initials": "SC",
   "logo": "logos/fb-shepherdville-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Siargao Island Institute of Technology",
@@ -16602,7 +16602,7 @@
   "short": "SPAC",
   "initials": "SPAC",
   "logo": "logos/fb-south-philippine-adventist-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "South SEED LPDH College",
@@ -16754,8 +16754,8 @@
   "place": "Sogod, Southern Leyte",
   "short": "SLSU",
   "initials": "SLSU",
-  "logo": "logos/ssu.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Southern Leyte State University",
@@ -16962,7 +16962,7 @@
   "short": "SMC Agro Tech",
   "initials": "SMC",
   "logo": "logos/fb-southern-mindanao-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Southern Mindanao Colleges",
@@ -17007,7 +17007,7 @@
   "short": "SPTCK",
   "initials": "SPTCK",
   "logo": "logos/fb-southern-philippine-technical-college-of-koronadal.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Southern Philippines Agriculture, Business, Marine and Aquatic School of Technology",
@@ -17087,8 +17087,8 @@
   "place": "Las Piñas City, Metro Manila",
   "short": "SISC",
   "initials": "SISC",
-  "logo": "logos/sisfu.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Southway College of Technology",
@@ -17196,7 +17196,7 @@
   "short": "St. Anthony College",
   "initials": "SAC",
   "logo": "logos/fb-st-anthony-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "St. Augustine School of Nursing",
@@ -17205,7 +17205,7 @@
   "short": "SASN Lipa",
   "initials": "SASN",
   "logo": "logos/fb-st-augustine-school-of-nursing.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "St. Augustine School of Nursing",
@@ -17214,7 +17214,7 @@
   "short": "SASN Lucena",
   "initials": "SASN",
   "logo": "logos/fb-st-augustine-school-of-nursing.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "St. Benedict College of Northern Luzon",
@@ -17241,7 +17241,7 @@
   "short": "SBLC",
   "initials": "SBLC",
   "logo": "logos/fb-st-bernadette-of-lourdes-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "St. Bridget College",
@@ -17384,8 +17384,8 @@
   "place": "Santa Rosa City, Laguna",
   "short": "SITIB",
   "initials": "SITIB",
-  "logo": "logos/urs.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "St. Ignatius Technical Institute of Business and Arts",
@@ -17393,8 +17393,8 @@
   "place": "Biñan City, Laguna",
   "short": "SITIB Biñan",
   "initials": "SITIB",
-  "logo": "logos/urs.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "St. Ignatius Technical Institute of Business and Arts",
@@ -17402,8 +17402,8 @@
   "place": "Cabuyao City, Laguna",
   "short": "SITIB Cabuyao",
   "initials": "SITIB",
-  "logo": "logos/urs.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "St. John Bosco College of Tayabas",
@@ -17411,8 +17411,8 @@
   "place": "Tayabas City, Quezon",
   "short": "SJBCT",
   "initials": "SJBCT",
-  "logo": "logos/uplb.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "St. John College of Buug Foundation",
@@ -17430,7 +17430,7 @@
   "short": "St. John Colleges",
   "initials": "SJC",
   "logo": "logos/fb-st-john-colleges.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "St. John of Beverly School",
@@ -17519,8 +17519,8 @@
   "place": "Rodriguez, Rizal",
   "short": "SJCR",
   "initials": "SJCR",
-  "logo": "logos/sjcqc.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "St. Jude College",
@@ -17537,8 +17537,8 @@
   "place": "Dasmariñas City, Cavite",
   "short": "SJCDC",
   "initials": "SJCDC",
-  "logo": "logos/sjc.phinma.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "St. Jude Thaddeus Institute of Technology",
@@ -17565,7 +17565,7 @@
   "short": "St. Louis College",
   "initials": "SLC",
   "logo": "logos/fb-st-louis-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "St. Louise de Marillac College of Sorsogon",
@@ -17708,8 +17708,8 @@
   "place": "Bulacan",
   "short": "SPUSM",
   "initials": "SPUSM",
-  "logo": "logos/spumanila.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "St. Paul University Dumaguete",
@@ -17762,8 +17762,8 @@
   "place": "Bacoor City, Cavite",
   "short": "SPI",
   "initials": "SPI",
-  "logo": "logos/urs.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "St. Peter Baptist College Foundation",
@@ -17772,7 +17772,7 @@
   "short": "SPBCF",
   "initials": "SPBCF",
   "logo": "logos/fb-st-peter-baptist-college-foundation.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "St. Peter's College",
@@ -17789,8 +17789,8 @@
   "place": "Balingasag, Misamis Oriental",
   "short": "SPCMO",
   "initials": "SPCMO",
-  "logo": "logos/spc.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "St. Peter's College of Ormoc",
@@ -17798,8 +17798,8 @@
   "place": "Ormoc City, Leyte",
   "short": "SPCO",
   "initials": "SPCO",
-  "logo": "logos/spc.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "St. Peter's College Seminary",
@@ -17807,8 +17807,8 @@
   "place": "San Pablo City, Laguna",
   "short": "SPCS",
   "initials": "SPCS",
-  "logo": "logos/spc.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "St. Rita's College of Balingasag",
@@ -17844,7 +17844,7 @@
   "short": "STCAS",
   "initials": "STCAS",
   "logo": "logos/fb-st-therese-college-of-arts-and-sciences.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "St. Therese of the Child Jesus Institute of Arts and Sciences",
@@ -17889,7 +17889,7 @@
   "short": "STMC Clark",
   "initials": "STMC",
   "logo": "logos/fb-st-thomas-more-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "St. Thomas More School of Law and Business",
@@ -17952,7 +17952,7 @@
   "short": "SCCST",
   "initials": "SCCST",
   "logo": "logos/fb-sta-catalina-s-college-of-science-and-technology.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Sta. Elena (Camarines Norte) College",
@@ -17961,7 +17961,7 @@
   "short": "SEC",
   "initials": "SEC",
   "logo": "logos/fb-sta-elena-camarines-norte-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Sta. Teresa College",
@@ -17988,7 +17988,7 @@
   "short": "Stella Maris College",
   "initials": "SMC",
   "logo": "logos/fb-stella-maris-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "STI College – Koronadal City",
@@ -18546,7 +18546,7 @@
   "short": "SNMC",
   "initials": "SNMC",
   "logo": "logos/fb-sto-nino-mactan-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Sto. Rosario Sapang Palay College",
@@ -18690,7 +18690,7 @@
   "short": "SDC",
   "initials": "SDC",
   "logo": "logos/fb-surigao-doctors-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Surigao Education Center",
@@ -18744,7 +18744,7 @@
   "short": "Surigao Sur Colleges",
   "initials": "SSC",
   "logo": "logos/fb-surigao-sur-colleges.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "System Plus Computer College",
@@ -18780,7 +18780,7 @@
   "short": "Tabaco College",
   "initials": "TC",
   "logo": "logos/fb-tabaco-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Tabor Hills College",
@@ -18789,7 +18789,7 @@
   "short": "Tabor Hills College",
   "initials": "THC",
   "logo": "logos/fb-tabor-hills-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Tagbilaran City College",
@@ -18798,7 +18798,7 @@
   "short": "TCC",
   "initials": "TCC",
   "logo": "logos/fb-tagbilaran-city-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Tagoloan Community College",
@@ -18843,7 +18843,7 @@
   "short": "TPC",
   "initials": "TPC",
   "logo": "logos/fb-talibon-polytechnic-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Talisay City College",
@@ -19050,7 +19050,7 @@
   "short": "TMLCR",
   "initials": "TMLCR",
   "logo": "logos/fb-teodoro-m-luansing-college-of-rosario.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "The Adelphi College",
@@ -19077,7 +19077,7 @@
   "short": "The College of Maasin",
   "initials": "CM",
   "logo": "logos/fb-the-college-of-maasin.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "The Fisher Valley College",
@@ -19113,7 +19113,7 @@
   "short": "The Lewis College",
   "initials": "LC",
   "logo": "logos/fb-the-lewis-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "The Manila Times College of Subic",
@@ -19173,7 +19173,7 @@
   "name": "The University of Manila",
   "campus": null,
   "place": "Manila, Metro Manila",
-  "short": "UM",
+  "short": "The University of Manila",
   "initials": "UM",
   "logo": null,
   "logo_source": null
@@ -19194,7 +19194,7 @@
   "short": "Tiwi Community College",
   "initials": "TCC",
   "logo": "logos/fb-tiwi-community-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Tomas Claudio Colleges",
@@ -19230,7 +19230,7 @@
   "short": "TMCC",
   "initials": "TMCC",
   "logo": "logos/fb-trece-martires-city-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Trent Information First Technical Career Insitute",
@@ -19238,8 +19238,8 @@
   "place": "Taytay, Rizal",
   "short": "TIFTC",
   "initials": "TIFTC",
-  "logo": "logos/urs.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "Treston International College",
@@ -19284,7 +19284,7 @@
   "short": "Tubod College",
   "initials": "TC",
   "logo": "logos/fb-tubod-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Ubay Community College",
@@ -19320,7 +19320,7 @@
   "short": "UM Digos College",
   "initials": "UMDC",
   "logo": "logos/fb-um-digos-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "UM Panabo College",
@@ -19598,8 +19598,8 @@
   "place": "Mandaue City, Cebu",
   "short": "UCCMF",
   "initials": "UCCMF",
-  "logo": "logos/uc.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "University of Cebu",
@@ -19749,7 +19749,7 @@
   "name": "University of Pangasinan",
   "campus": null,
   "place": "Dagupan City, Pangasinan",
-  "short": "UP",
+  "short": "University of Pangasinan",
   "initials": "UP",
   "logo": "logos/up.phinma.edu.ph.webp",
   "logo_source": "website"
@@ -19992,8 +19992,8 @@
   "name": "University of Science and Technology in Southern Philippines",
   "campus": "Alubijid",
   "place": "Alubijid, Misamis Oriental",
-  "short": "USTSP Alubijid",
-  "initials": "USTSP",
+  "short": "USTP Alubijid",
+  "initials": "USTP",
   "logo": "logos/ustp.edu.ph.webp",
   "logo_source": "website"
  },
@@ -20001,8 +20001,8 @@
   "name": "University of Science and Technology in Southern Philippines",
   "campus": "Balubal",
   "place": "Cagayan de Oro City, Misamis Oriental",
-  "short": "USTSP Balubal",
-  "initials": "USTSP",
+  "short": "USTP Balubal",
+  "initials": "USTP",
   "logo": "logos/ustp.edu.ph.webp",
   "logo_source": "website"
  },
@@ -20010,8 +20010,8 @@
   "name": "University of Science and Technology in Southern Philippines",
   "campus": "Villanueva",
   "place": "Villanueva, Misamis Oriental",
-  "short": "USTSP Villanueva",
-  "initials": "USTSP",
+  "short": "USTP Villanueva",
+  "initials": "USTP",
   "logo": "logos/ustp.edu.ph.webp",
   "logo_source": "website"
  },
@@ -20019,8 +20019,8 @@
   "name": "University of Science and Technology of Southern Philippines",
   "campus": null,
   "place": "Cagayan de Oro City, Misamis Oriental",
-  "short": "USTSP",
-  "initials": "USTSP",
+  "short": "USTP",
+  "initials": "USTP",
   "logo": "logos/ustp.edu.ph.webp",
   "logo_source": "website"
  },
@@ -20028,8 +20028,8 @@
   "name": "University of Science and Technology of Southern Philippines",
   "campus": "Claveria",
   "place": "Claveria, Misamis Oriental",
-  "short": "USTSP Claveria",
-  "initials": "USTSP",
+  "short": "USTP Claveria",
+  "initials": "USTP",
   "logo": "logos/ustp.edu.ph.webp",
   "logo_source": "website"
  },
@@ -20037,8 +20037,8 @@
   "name": "University of Science and Technology of Southern Philippines",
   "campus": "Jasaan",
   "place": "Jasaan, Misamis Oriental",
-  "short": "USTSP Jasaan",
-  "initials": "USTSP",
+  "short": "USTP Jasaan",
+  "initials": "USTP",
   "logo": "logos/ustp.edu.ph.webp",
   "logo_source": "website"
  },
@@ -20046,8 +20046,8 @@
   "name": "University of Science and Technology of Southern Philippines",
   "campus": "Oroquieta",
   "place": "Oroquieta City, Misamis Occidental",
-  "short": "USTSP Oroquieta",
-  "initials": "USTSP",
+  "short": "USTP Oroquieta",
+  "initials": "USTP",
   "logo": "logos/ustp.edu.ph.webp",
   "logo_source": "website"
  },
@@ -20055,8 +20055,8 @@
   "name": "University of Science and Technology of Southern Philippines",
   "campus": "Panaon",
   "place": "Panaon, Misamis Occidental",
-  "short": "USTSP Panaon",
-  "initials": "USTSP",
+  "short": "USTP Panaon",
+  "initials": "USTP",
   "logo": "logos/ustp.edu.ph.webp",
   "logo_source": "website"
  },
@@ -20073,8 +20073,8 @@
   "name": "University of Southeastern Philippines",
   "campus": "Bislig Campus",
   "place": "Bislig City, Surigao del Sur",
-  "short": "USP Bislig",
-  "initials": "USP",
+  "short": "USeP Bislig",
+  "initials": "USeP",
   "logo": "logos/usep.edu.ph.webp",
   "logo_source": "website"
  },
@@ -20082,8 +20082,8 @@
   "name": "University of Southeastern Philippines",
   "campus": "Main campus",
   "place": "Davao City, Davao del Sur",
-  "short": "USP",
-  "initials": "USP",
+  "short": "USeP",
+  "initials": "USeP",
   "logo": "logos/usep.edu.ph.webp",
   "logo_source": "website"
  },
@@ -20091,8 +20091,8 @@
   "name": "University of Southeastern Philippines",
   "campus": "Mintal",
   "place": "Davao City, Davao del Sur",
-  "short": "USP Mintal",
-  "initials": "USP",
+  "short": "USeP Mintal",
+  "initials": "USeP",
   "logo": "logos/usep.edu.ph.webp",
   "logo_source": "website"
  },
@@ -20210,8 +20210,8 @@
   "place": "Tacloban City, Leyte",
   "short": "UPVTC",
   "initials": "UPVTC",
-  "logo": "logos/uplb.edu.ph.webp",
-  "logo_source": "website"
+  "logo": null,
+  "logo_source": null
  },
  {
   "name": "University of the Philippines Manila",
@@ -20373,7 +20373,7 @@
   "short": "USATC",
   "initials": "USATC",
   "logo": "logos/fb-usat-college-sagay-city.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "UST GENERAL SANTOS",
@@ -20445,7 +20445,7 @@
   "short": "Villaflores College",
   "initials": "VC",
   "logo": "logos/fb-villaflores-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "Village Montessori School and Colleges",
@@ -20670,7 +20670,7 @@
   "short": "West Point College",
   "initials": "WPC",
   "logo": "logos/fb-west-point-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  },
  {
   "name": "West Prime Horizon Institute",
@@ -21147,6 +21147,6 @@
   "short": "ZEC",
   "initials": "ZEC",
   "logo": "logos/fb-zamsula-everlasting-college.webp",
-  "logo_source": "website"
+  "logo_source": "facebook"
  }
 ]

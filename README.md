@@ -25,6 +25,8 @@ https://cdn.jsdelivr.net/gh/zannn123/ph-school-logos@main/<logo>
 
 For example: `https://cdn.jsdelivr.net/gh/zannn123/ph-school-logos@main/logos/jrmsu.edu.ph.webp`
 
+High school logos are stored by DepEd school ID: `logos/hs/<deped_id>.webp`. New ones are still being added, so an app can request a high school's logo by its ID and show the initials if the file isn't there yet.
+
 ## Where the logos come from
 
 `logo_source` records where each logo was found:
